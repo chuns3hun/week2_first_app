@@ -1,8 +1,3 @@
-# week2_first_app
-
-A new Flutter project.
-"# week2_first_app" 
-
 # 2주차 Flutter 앱 구동 및 환경 구축 보고서
 
 ## 1. 개발환경 체크리스트
@@ -10,6 +5,10 @@ A new Flutter project.
 - [x] flutter --version
 - [x] flutter doctor -v
 - [x] flutter devices
+
+`flutter doctor -v`에서 문제로 나온 항목은 Visual Studio 하나입니다. Windows 데스크톱 앱을 빌드할 때만 필요한 항목이라 이번에 쓰는 Android 에뮬레이터 실행과는 관계가 없습니다. Android toolchain, Chrome, Network resources는 모두 [√]입니다. 다음 행동: 지금은 조치하지 않고, Windows 앱을 만들 일이 생기면 그때 "Desktop development with C++"를 설치합니다.
+
+캡처한 `flutter devices` 결과에는 Android 기기가 보이지 않습니다. 실제 실행은 에뮬레이터를 켠 뒤 `emulator-5554`를 지정해서 했고, 2번 캡처 오른쪽에서 에뮬레이터 화면을 확인할 수 있습니다.
 
 ### 실행 화면
 ![1번 과제](./screenshots/2주차%201번%20과제.png)
@@ -43,3 +42,11 @@ A new Flutter project.
 | **행동** | Android Studio SDK Manager의 SDK Tools에서 `Show Package Details`를 활성화한 후 `NDK (Side by side) 28.2.13676358` 버전을 수동 설치하고 `flutter run -d emulator-5554` 명령어로 재검증했습니다. |
 | **결과** | NDK 설치 전에는 빌드가 실패했으나, 수정 후 에뮬레이터 화면에 수정한 `Hello World!` 문구가 오류 없이 정상 출력되었습니다. |
 | **다음** | 3주차 위젯 및 상태 관리 학습을 준비하기 위해 Flutter의 Hot Reload 원리와 State 변경 시 UI 렌더링 과정을 추가로 살펴볼 예정입니다. |
+
+---
+
+## 제출 후 보완 (2026-11-30)
+- README 맨 위에 남아 있던 기본 문구를 지웠습니다.
+- doctor 경고에 대한 판단과 `flutter devices` 결과 설명을 1번 항목에 추가했습니다.
+- 프로젝트 폴더 안에 같은 이름의 폴더(`week2_first_app/`)가 하나 더 있어서 GitHub에 빈 하위 저장소로 올라가 있었습니다. 저장소에서는 빼고 `.gitignore`에 넣었습니다.
+- 제출 commit은 위에 적은 `e134646` 그대로입니다.

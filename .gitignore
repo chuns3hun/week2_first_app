@@ -46,3 +46,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# 안쪽에 잘못 만든 같은 이름 폴더
+/week2_first_app/
